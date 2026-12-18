@@ -247,7 +247,7 @@
       [
         "5.",
         "29.07.2025",
-        "09:49",
+        "09:56",
         "Žádost insolvenčního správce",
         "I_582",
         "plný text\r\n                       (725 kB)",
@@ -2805,71 +2805,11 @@
         "Ministerstvo spravedlnosti ČR, Vyšehradská 16, 128 10 Praha 2, Česká republika."
       ]
     ],
-    "A": [
-      [
-        "5.",
-        "29.07.2025",
-        "09:56",
-        "Žádost insolvenčního správce",
-        "I_582",
-        "plný text\r\n                       (725 kB)",
-        "",
-        "",
-        ""
-      ]
-    ],
-    "B": [
-      [
-        "5.",
-        "29.07.2025",
-        "09:56",
-        "Žádost insolvenčního správce",
-        "I_582",
-        "plný text\r\n                       (725 kB)",
-        "",
-        "",
-        ""
-      ]
-    ],
-    "C": [
-      [
-        "5.",
-        "29.07.2025",
-        "09:56",
-        "Žádost insolvenčního správce",
-        "I_582",
-        "plný text\r\n                       (725 kB)",
-        "",
-        "",
-        ""
-      ]
-    ],
-    "D": [
-      [
-        "5.",
-        "29.07.2025",
-        "09:56",
-        "Žádost insolvenčního správce",
-        "I_582",
-        "plný text\r\n                       (725 kB)",
-        "",
-        "",
-        ""
-      ]
-    ],
-    "P": [
-      [
-        "5.",
-        "29.07.2025",
-        "09:56",
-        "Žádost insolvenčního správce",
-        "I_582",
-        "plný text\r\n                       (725 kB)",
-        "",
-        "",
-        ""
-      ]
-    ]
+    "A": [],
+    "B": [],
+    "C": [],
+    "D": [],
+    "P": []
   },
   "4C2E35F83AE7912BE06333F21FACBE50": {
     "main": [
@@ -7588,6 +7528,17 @@
         "Návrh na uspokojení pohledávky za podstatou",
         "I_420",
         "plný text\r\n                       (181 kB)",
+        "",
+        "",
+        ""
+      ],
+      [
+        "102.",
+        "18.12.2026",
+        "07:07",
+        "Výzva na správce",
+        "I_195",
+        "plný text\r\n                       (182 kB)",
         "",
         "",
         ""
